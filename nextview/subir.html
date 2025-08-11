@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link rel="stylesheet" href="style.css">
+  <title>App de Películas</title>
+</head>
+
+<body>
+    
+  <div class="upload-section">
+    <h2>Subir Nueva Película</h2>
+    <input type="text" id="titulo" placeholder="Título">
+    <input type="file" id="poster" accept="image/*">
+    <input type="file" id="video" accept="video/mp4">
+    <button onclick="subirPelicula()">Subir Película</button>
+  </div>
+
+  <div id="notificacion" class="noti oculto">¡Nueva película añadida!</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
